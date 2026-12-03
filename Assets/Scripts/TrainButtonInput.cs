@@ -75,6 +75,9 @@ public class TrainButtonInput : MonoBehaviour
             return;
         }
 
+        if (!trainManager.CanAnswerCurrentWagon)
+            return;
+
         DoorwayTrigger currentExit =
             FindExitDoorTrigger(buttonTransform);
 
