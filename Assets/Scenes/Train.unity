@@ -1137,6 +1137,11 @@ MonoBehaviour:
   audioSource: {fileID: 1432044872}
   correctSound: {fileID: 8300000, guid: 7b6fa16d19b21ed47858b3b285b68c39, type: 3}
   wrongSound: {fileID: 8300000, guid: bb8d1eaab02f52e4facf36325e3cb5fc, type: 3}
+  tutorial: 1
+  tutorialText: {fileID: 0}
+  tutorialPageDuration: 4
+  tutorialBadTrainPrefab: {fileID: 120226690454250646, guid: 4a053f4324cdb774285a85d3ae5ac12e, type: 3}
+  dogAnomalySound: {fileID: 8300000, guid: 400939b0b15fc9f4aa7538a8d8062108, type: 3}
 --- !u!1 &1755372598
 GameObject:
   m_ObjectHideFlags: 0

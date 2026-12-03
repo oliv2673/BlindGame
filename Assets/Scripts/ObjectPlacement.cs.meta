@@ -1,2 +1,15 @@
 fileFormatVersion: 2
 guid: b4918a278afaccb42b1000e1a21c0ba6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - goodTrainPrefab: {instanceID: 0}
+  - audioSource: {instanceID: 0}
+  - correctSound: {instanceID: 0}
+  - wrongSound: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
