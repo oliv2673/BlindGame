@@ -719,6 +719,10 @@ PrefabInstance:
       propertyPath: openOffset.z
       value: -1
       objectReference: {fileID: 0}
+    - target: {fileID: 96752672275367554, guid: 458d7dc37999fd640818031b5532934c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5e62b037773d3b64a90b7f9327ef8ad3, type: 2}
     - target: {fileID: 120226690454250646, guid: 458d7dc37999fd640818031b5532934c, type: 3}
       propertyPath: m_Name
       value: Train
@@ -779,6 +783,10 @@ PrefabInstance:
       propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2267039168516799261, guid: 458d7dc37999fd640818031b5532934c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5e62b037773d3b64a90b7f9327ef8ad3, type: 2}
     - target: {fileID: 2300774136565591016, guid: 458d7dc37999fd640818031b5532934c, type: 3}
       propertyPath: openOffset.z
       value: 1
@@ -807,6 +815,14 @@ PrefabInstance:
       propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3632729021877817096, guid: 458d7dc37999fd640818031b5532934c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5e62b037773d3b64a90b7f9327ef8ad3, type: 2}
+    - target: {fileID: 3892079012471581354, guid: 458d7dc37999fd640818031b5532934c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5e62b037773d3b64a90b7f9327ef8ad3, type: 2}
     - target: {fileID: 4329024172679304636, guid: 458d7dc37999fd640818031b5532934c, type: 3}
       propertyPath: openOffset.z
       value: -1
@@ -839,6 +855,22 @@ PrefabInstance:
       propertyPath: closeWhenPlayerEnters
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7409035472238345174, guid: 458d7dc37999fd640818031b5532934c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5e62b037773d3b64a90b7f9327ef8ad3, type: 2}
+    - target: {fileID: 7543787208926401763, guid: 458d7dc37999fd640818031b5532934c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5e62b037773d3b64a90b7f9327ef8ad3, type: 2}
+    - target: {fileID: 8772814721299935417, guid: 458d7dc37999fd640818031b5532934c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5e62b037773d3b64a90b7f9327ef8ad3, type: 2}
+    - target: {fileID: 8934969059393682954, guid: 458d7dc37999fd640818031b5532934c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5e62b037773d3b64a90b7f9327ef8ad3, type: 2}
     - target: {fileID: 9162686237105861732, guid: 458d7dc37999fd640818031b5532934c, type: 3}
       propertyPath: m_TagString
       value: Normal
