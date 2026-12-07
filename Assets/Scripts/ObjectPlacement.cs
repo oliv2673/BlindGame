@@ -41,7 +41,7 @@ public class ObjectPlacement : MonoBehaviour
     private List<GameObject> spawnedTrains = new List<GameObject>();
 
     [Header("Tutorial")]
-    public bool tutorial = true;
+    public bool tutorial = false;
     public TMP_Text tutorialText;
     [Min(1f)] public float tutorialPageDuration = 4f;
     public GameObject tutorialBadTrainPrefab;
