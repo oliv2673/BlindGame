@@ -148,7 +148,7 @@ public class ObjectPlacement : MonoBehaviour
                 tutorialCanAnswer = true;
         }
 
-        Debug.Log("Train spawned: " + selectedTrain.name);
+        // Debug.Log("Train spawned: " + selectedTrain.name);
 
         spawnedTrains.Add(spawnedTrain);
 
